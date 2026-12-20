@@ -9,7 +9,7 @@ RUN --mount=type=cache,dst=/var/cache \
     --mount=type=cache,dst=/var/log \
     --mount=type=tmpfs,dst=/tmp \
     --mount=type=bind,source=build_files,target=/ctx \
-    /ctx/build.sh
+    bash /ctx/build.sh
 
 ### Clean up temporary files and verify the container
 RUN ostree container commit
