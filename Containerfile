@@ -1,5 +1,6 @@
 ARG FEDORA_MAJOR_VERSION=latest
-FROM ghcr.io/ublue-os/kinoite-main:${FEDORA_MAJOR_VERSION}
+FROM ghcr.io/ublue-os/kinoite-main:43
+
 
 ### Copy custom system files (wallpapers, configs, branding) into the image
 #COPY system_files/ /
