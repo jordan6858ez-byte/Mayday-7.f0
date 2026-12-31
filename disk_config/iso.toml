@@ -1,0 +1,8 @@
+[customizations.installer.kickstart]
+contents = """
+text --non-interactive
+zerombr
+clearpart --all --initlabel
+autopart --nohome --type=btrfs
+reboot
+"""
